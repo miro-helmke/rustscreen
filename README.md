@@ -1,7 +1,7 @@
 # RustScreen
 
-[![CI](https://github.com/miro187/rustscreen/actions/workflows/ci.yml/badge.svg)](https://github.com/miro187/rustscreen/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/miro187/rustscreen)](https://github.com/miro187/rustscreen/releases)
+[![CI](https://github.com/miro-helmke/rustscreen/actions/workflows/ci.yml/badge.svg)](https://github.com/miro-helmke/rustscreen/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/miro-helmke/rustscreen)](https://github.com/miro-helmke/rustscreen/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **Self-hosted screen sharing and remote control — on your LAN or over the internet.**
@@ -53,7 +53,7 @@ Verify with `ffmpeg -version`.
 
 ### 2. Run RustScreen
 
-Download the latest `rustscreen-*-windows-x86_64.zip` from [Releases](https://github.com/miro187/rustscreen/releases), or build from source (see below), then:
+Download the latest `rustscreen-*-windows-x86_64.zip` from [Releases](https://github.com/miro-helmke/rustscreen/releases), or build from source (see below), then:
 
 ```powershell
 .\rustscreen.exe
@@ -139,7 +139,7 @@ The relay's viewer UI is embedded in the relay binary, so Vercel is not required
 Requirements: **Rust 1.85+**, **ffmpeg**, and on Windows the **MSVC C++ build tools**.
 
 ```bash
-git clone https://github.com/miro187/rustscreen.git
+git clone https://github.com/miro-helmke/rustscreen.git
 cd rustscreen
 cargo build --release
 # binaries: target/release/rustscreen(.exe) and target/release/rustscreen-relay(.exe)
